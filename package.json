@@ -1,0 +1,28 @@
+{
+  "name": "kanasu-birthday-website",
+  "version": "1.0.0",
+  "description": "A cinematic birthday website with fluid animations and smooth transitions",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite preview --port 3000"
+  },
+  "keywords": [
+    "birthday",
+    "website",
+    "animations",
+    "cinematic",
+    "romantic",
+    "interactive"
+  ],
+  "author": "T",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "lottie-web": "^5.12.2"
+  }
+}

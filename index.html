@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Heart Animation Canvas -->
+    <canvas id="heartCanvas" class="heart-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="particles"></div>
+        
+        <!-- Flower Animation Container -->
+        <div class="flower-container">
+            <div class="flower">🌸</div>
+            <div class="flower">🌺</div>
+            <div class="flower">🌻</div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="typewriter-line">For someone who turns small ordinary things into whole reasons to smile.</span>
+                <span class="typewriter-line">A little thing I made — press open.</span>
+            </h1>
+            <button class="cta-button" onclick="openMainContent()">
+                Open →
+            </button>
+        </div>
+        <div class="moon"></div>
+    </section>
+
+    <!-- Main Content Container -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Intro Section -->
+        <section class="intro-section">
+            <p class="intro-text">Not a poem, not a letter — just a few frames we've made accidental together.</p>
+        </section>
+
+        <!-- Memory Cards Section -->
+        <section class="memory-section">
+            <h2 class="section-title">Little Moments</h2>
+            <div class="memory-cards">
+                <div class="memory-card" onclick="flipCard(this)">
+                    <div class="card-front">
+                        <div class="card-emoji">🌙</div>
+                        <p>That night we kept looking for the moon.</p>
+                    </div>
+                    <div class="card-back">
+                        <p>"You said the moon looked jealous — and I agreed."</p>
+                        <div class="card-photo">
+                            <img src="IMG_20250502_170551996.jpg" alt="Moon memory" class="masked-image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card" onclick="flipCard(this)">
+                    <div class="card-front">
+                        <div class="card-emoji">🎞️</div>
+                        <p>Two reels, one uncontrolled laugh.</p>
+                    </div>
+                    <div class="card-back">
+                        <p>"You spammed 😂 and I still haven't forgiven that smile."</p>
+                        <div class="card-photo">
+                            <img src="IMG-20250809-WA0003.jpg" alt="Reel memory" class="masked-image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card" onclick="flipCard(this)">
+                    <div class="card-front">
+                        <div class="card-emoji">🎤</div>
+                        <p>Poster chaos & your 'vice-chair' face.</p>
+                    </div>
+                    <div class="card-back">
+                        <p>"You doing everything with a little extra grace — I noticed."</p>
+                        <div class="card-photo">
+                            <img src="Snapchat-636389836.jpg" alt="Event memory" class="masked-image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-card" onclick="flipCard(this)">
+                    <div class="card-front">
+                        <div class="card-emoji">🐜</div>
+                        <p>Cheenti & Paglu — a short legend.</p>
+                    </div>
+                    <div class="card-back">
+                        <p>"You called me cheenti once — I'm proud to be small and useful."</p>
+                        <div class="card-photo">
+                            <img src="f065b3c46ae81c504bc5c72459ed0d33.jpg" alt="Cheenti memory" class="masked-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fluid Animation Section -->
+        <section class="fluid-section">
+            <h2 class="section-title">A Heart in Glass</h2>
+            <div class="fluid-container">
+                <div class="glass-jar" id="glass-jar">
+                    <div class="liquid" id="liquid"></div>
+                    <div class="heart" id="heart"></div>
+                </div>
+                <button class="animate-button" onclick="startFluidAnimation()">Watch the Magic</button>
+            </div>
+        </section>
+
+        <!-- Playlist Section -->
+        <section class="playlist-section">
+            <h2 class="section-title">A few songs to make the morning smell like you</h2>
+            <div class="playlist-container">
+                <div class="playlist-item">
+                    <div class="song-info">
+                        <h3>Song Title 1</h3>
+                        <p>Artist Name</p>
+                    </div>
+                    <button class="play-button">▶</button>
+                </div>
+                <div class="playlist-item">
+                    <div class="song-info">
+                        <h3>Song Title 2</h3>
+                        <p>Artist Name</p>
+                    </div>
+                    <button class="play-button">▶</button>
+                </div>
+                <div class="playlist-item">
+                    <div class="song-info">
+                        <h3>Song Title 3</h3>
+                        <p>Artist Name</p>
+                    </div>
+                    <button class="play-button">▶</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Note Section -->
+        <section class="note-section">
+            <div class="note-container" id="note-container">
+                <button class="note-button" onclick="revealNote()">Open the Letter</button>
+                <div class="note-content hidden" id="note-content">
+                    <div class="confetti"></div>
+                    <div class="note-text">
+                        <h3>For Ms. Pie —</h3>
+                        <p>You make small things hum. The terrace, a late reel, a reckless "pagal" — all of them feel like tiny homecomings with you.</p>
+                        <p>I wanted to bring these pieces together so, on your day, you have one quiet place that remembers — how you laugh, how you fuss, and how you turn ordinary into a little ritual.</p>
+                        <p>Happy birthday. Stay the same spark — and if you ever want someone to steal your blanket, you know who to call.</p>
+                        <p class="signature">— T.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Open When Section -->
+        <section class="open-when-section">
+            <h2 class="section-title">Open When...</h2>
+            <div class="open-when-cards">
+                <div class="open-when-card" onclick="openWhenCard(this)">
+                    <h3>Open when you miss the small stupid things</h3>
+                    <div class="card-content hidden">
+                        <p>"Remember the moon? Go look up. I promised to be clumsy and still hold the ladder."</p>
+                    </div>
+                </div>
+                <div class="open-when-card" onclick="openWhenCard(this)">
+                    <h3>Open when you need a laugh</h3>
+                    <div class="card-content hidden">
+                        <p>"You once said 'I will kill u' for a reel — that is still my proudest achievement."</p>
+                    </div>
+                </div>
+                <div class="open-when-card" onclick="openWhenCard(this)">
+                    <h3>Open when you want to see me</h3>
+                    <div class="card-content hidden">
+                        <p>"I'll bring the blanket, you bring the drama."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Easter Egg Section -->
+        <section class="easter-egg-section">
+            <div class="easter-egg-container">
+                <div class="cheenti" id="cheenti" onclick="activateEasterEgg()">🐜</div>
+                <p class="easter-egg-hint">Find the cheenti → tap 3 times</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with coffee, bad jokes, and some good intent. — T.</p>
+            <a href="#" class="footer-cta">Send me a smile :)</a>
+        </footer>
+    </div>
+
+    <!-- Text Scatter Effect -->
+    <div id="text-scatter" class="text-scatter hidden">
+        <span class="scattered-text">Happy</span>
+        <span class="scattered-text">Birthday</span>
+        <span class="scattered-text">Ms.</span>
+        <span class="scattered-text">Pie</span>
+        <span class="scattered-text">✨</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
